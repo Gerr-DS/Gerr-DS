@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" role="img" aria-label="Animated black and white comic caption: Build, test, repeat">
+<defs>
+  <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#171717" opacity=".22"/></pattern>
+</defs>
+<rect x="5" y="5" width="990" height="140" rx="10" fill="#F7F4EC" stroke="#171717" stroke-width="8"/>
+<rect x="14" y="14" width="972" height="122" fill="url(#dots)"/>
+<path d="M45 110L95 35 145 110 95 92Z" fill="#171717">
+  <animateTransform attributeName="transform" type="rotate" values="-3 95 78;3 95 78;-3 95 78" dur="3.2s" repeatCount="indefinite"/>
+</path>
+<text x="545" y="67" text-anchor="middle" font-family="Impact,'Arial Black',sans-serif" font-size="47" font-weight="900" fill="#171717">BUILD. TEST. REPEAT.</text>
+<text x="545" y="105" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-style="italic" fill="#333">The next issue is in progress</text>
+<path d="M875 27l12 25 28-5-17 23 16 22-29-7-15 25-4-29-28-10 26-12Z" fill="none" stroke="#171717" stroke-width="5">
+  <animate attributeName="opacity" values="1;.35;1" dur="1.8s" repeatCount="indefinite"/>
+</path>
+</svg>

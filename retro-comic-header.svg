@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">Gerry Dimasarya - Software Developer</title>
+<desc id="desc">Black and white vintage paper comic book banner with halftone dots, inked panels and speech bubbles.</desc>
+<defs>
+  <pattern id="paperDots" width="13" height="13" patternUnits="userSpaceOnUse">
+    <circle cx="3" cy="3" r="1.35" fill="#222" opacity=".22"/>
+  </pattern>
+  <pattern id="grain" width="90" height="90" patternUnits="userSpaceOnUse">
+    <path d="M4 12l2 1M32 66l3-1M73 21l2 2M56 84l2-1M17 43l1 2" stroke="#222" stroke-width="1" opacity=".12"/>
+  </pattern>
+  <filter id="inkShadow" x="-20%" y="-20%" width="150%" height="150%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="2"/>
+    <feOffset dx="5" dy="6"/>
+    <feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect x="5" y="5" width="1190" height="380" rx="8" fill="#F7F4EC" stroke="#171717" stroke-width="10"/>
+<rect x="15" y="15" width="1170" height="360" fill="url(#paperDots)"/>
+<rect x="15" y="15" width="1170" height="360" fill="url(#grain)"/>
+<path d="M18 24H1180V72H18Z" fill="#171717"/>
+<text x="42" y="57" fill="#F7F4EC" font-family="Georgia,serif" font-size="24" font-weight="bold" letter-spacing="5">THE DEVELOPER CHRONICLES</text>
+<text x="1150" y="55" text-anchor="end" fill="#F7F4EC" font-family="Georgia,serif" font-size="18">NO. 001</text>
+<g filter="url(#inkShadow)">
+  <path d="M50 102L810 91 790 280 70 296Z" fill="#FFFDF7" stroke="#171717" stroke-width="9"/>
+  <path d="M78 121L782 111" stroke="#171717" stroke-width="3"/>
+  <text x="95" y="183" fill="#171717" font-family="Impact,'Arial Black',sans-serif" font-size="70" font-weight="900" letter-spacing="1">GERRY DIMASARYA</text>
+  <text x="100" y="235" fill="#171717" font-family="Georgia,serif" font-size="32" font-style="italic" font-weight="bold">SOFTWARE DEVELOPER</text>
+  <text x="101" y="270" fill="#333" font-family="Arial,sans-serif" font-size="20" font-weight="bold" letter-spacing="2">IPB UNIVERSITY  •  FULL-STACK &amp; WEB DEVELOPMENT</text>
+</g>
+<g transform="translate(865 115) rotate(7)" filter="url(#inkShadow)">
+  <path d="M5 18L280 0 258 151 0 165Z" fill="#FFFDF7" stroke="#171717" stroke-width="8"/>
+  <path d="M33 40l218 0M22 133l220-13" stroke="#171717" stroke-width="2" stroke-dasharray="5 7"/>
+  <text x="140" y="104" text-anchor="middle" fill="#171717" stroke="#171717" stroke-width="1" paint-order="stroke" font-family="Impact,'Arial Black',sans-serif" font-size="66" font-weight="900">POW!</text>
+</g>
+<path d="M835 318l20-27 12 25 28-7-17 23 18 21-29-4-14 26-7-29-29-4 23-17Z" fill="#171717"/>
+<path d="M1050 290l12-22 13 22 25-3-17 19 12 23-25-10-18 18 3-27-22-12Z" fill="none" stroke="#171717" stroke-width="5"/>
+<text x="60" y="348" fill="#171717" font-family="Georgia,serif" font-size="18" font-style="italic">A story of code, curiosity, and continuous learning...</text>
+</svg>

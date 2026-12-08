@@ -1,0 +1,16 @@
+# Retro Paper Comic GitHub Profile
+
+## Install
+
+1. Create a **public** GitHub repository named exactly `Gerr-DS` (your GitHub username).
+2. Copy `README.md` to the repository root.
+3. Copy the entire `assets/` folder to the repository root, keeping the filenames and paths unchanged.
+4. Commit and push the files.
+
+## Theme
+
+The design uses monochrome ink, off-white paper, halftone dots, comic panels, and speech-bubble lettering.
+
+## Animation note
+
+`assets/comic-motion.svg` uses subtle SVG animation (SMIL). GitHub may sanitize or display SVG animation differently depending on its renderer. If the motion is not shown, the static artwork remains visible. For the most reliable animated README media, use a GIF hosted in the repository.
