@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="105" viewBox="0 0 1200 105" role="img" aria-label="Vintage black and white comic divider">
-<defs><pattern id="halftone" width="11" height="11" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.7" fill="#171717" opacity=".25"/></pattern></defs>
-<rect x="4" y="4" width="1192" height="97" rx="8" fill="#F7F4EC" stroke="#171717" stroke-width="7"/>
-<rect x="12" y="12" width="1176" height="81" fill="url(#halftone)"/>
-<path d="M360 15L840 8 820 96 340 96Z" fill="#FFFDF7" stroke="#171717" stroke-width="6"/>
-<text x="590" y="68" text-anchor="middle" font-family="Impact,'Arial Black',sans-serif" font-size="42" font-weight="900" fill="#171717">TO BE CONTINUED...</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="105" viewBox="0 0 1200 105">
+<defs><pattern id="d" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#171717" opacity=".28"/></pattern></defs>
+<rect width="1200" height="105" fill="#f7f4ec"/>
+<path d="M10 18L1188 8L1178 88L20 96Z" fill="url(#d)" stroke="#171717" stroke-width="5"/>
+<path d="M28 28L1170 20L1163 76L35 83Z" fill="#f7f4ec" stroke="#171717" stroke-width="2"/>
+<text x="600" y="66" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="900" letter-spacing="9" fill="#171717">••• NEXT PANEL •••</text>
 </svg>
