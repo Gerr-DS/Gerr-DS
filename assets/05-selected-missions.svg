@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 382" width="900" height="382">
+  
+  <defs>
+    <!-- Coarse Ben-Day Halftone Pattern -->
+    <pattern id="halftone-coarse" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#111111" fill-opacity="0.22"/>
+      <circle cx="6" cy="6" r="1.4" fill="#111111" fill-opacity="0.22"/>
+    </pattern>
+
+    <!-- Fine Manga Screentone Pattern -->
+    <pattern id="halftone-fine" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="2.5" r="0.95" fill="#111111" fill-opacity="0.18"/>
+    </pattern>
+
+    <!-- Dark Screentone Pattern -->
+    <pattern id="halftone-dark" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#111111"/>
+      <circle cx="3" cy="3" r="1.35" fill="#ffffff" fill-opacity="0.22"/>
+    </pattern>
+
+    <!-- Diagonal Action Hatching -->
+    <pattern id="diag-hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#111111" stroke-width="2" stroke-opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <rect x="4" y="4" width="892" height="374" fill="#ffffff"/>
+  <rect x="20" y="22" width="866" height="348" fill="#111111"/>
+  <rect x="14" y="16" width="866" height="348" fill="#ffffff" stroke="#111111" stroke-width="4.5"/>
+  <rect x="14" y="16" width="866" height="348" fill="url(#halftone-coarse)"/>
+
+  <!-- Header -->
+  <rect x="34" y="8" width="310" height="38" fill="#111111"/>
+  <rect x="29" y="3" width="310" height="38" fill="#ffffff" stroke="#111111" stroke-width="3.5"/>
+  <text x="184" y="28" text-anchor="middle" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="18.5" fill="#111111">💥 SELECTED MISSIONS</text>
+
+  <rect x="354" y="10" width="335" height="28" fill="#111111"/>
+  <text x="521" y="29" text-anchor="middle" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="13" fill="#ffffff">Four projects. Four different problems to solve.</text>
+
+  <!-- Animated Clash SFX -->
+  <g transform="translate(700, 36) rotate(-6)">
+    <text x="0" y="0" text-anchor="start" font-family="'DejaVu Sans', 'Droid Sans Fallback', Arial, sans-serif" font-weight="bold" font-size="18" fill="none" stroke="#111111" stroke-width="5" stroke-linejoin="round" >CLASH!! ズガァン</text>
+<text x="0" y="0" text-anchor="start" font-family="'DejaVu Sans', 'Droid Sans Fallback', Arial, sans-serif" font-weight="bold" font-size="18" fill="#ffffff" >CLASH!! ズガァン</text>
+    <animateTransform attributeName="transform" type="translate" values="700,36; 704,32; 698,37; 700,36" dur="0.55s" repeatCount="indefinite"/>
+  </g>
+
+  
+    <g transform="translate(30, 74)">
+      <rect x="5" y="5" width="404" height="132" fill="#111111"/>
+      <rect x="0" y="0" width="404" height="132" fill="#ffffff" stroke="#111111" stroke-width="3.5"/>
+      <rect x="0" y="0" width="404" height="32" fill="#111111"/>
+      <text x="14" y="21" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="14.5" fill="#ffffff">🧭 CV-PORTO</text>
+      <rect x="292" y="5" width="102" height="22" fill="#ffffff"/>
+      <text x="343" y="20" text-anchor="middle" font-family="'Courier New', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-weight="bold" font-size="11" fill="#111111">MISSION 01</text>
+
+      <text x="14" y="53" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="13.5" fill="#111111">Personal Portfolio Website</text>
+      <text x="14" y="74" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="12" fill="#333333">Showcases my profile, technical skills, and shipped development work.</text>
+
+      <line x1="14" y1="92" x2="390" y2="92" stroke="#111111" stroke-width="1.5" stroke-dasharray="6 4"/>
+      <text x="14" y="114" font-family="'Courier New', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-weight="bold" font-size="11" fill="#111111">LOADOUT: HTML • CSS • JS • GITHUB PAGES</text>
+      <text x="390" y="114" text-anchor="end" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="11.5" fill="#111111">CLEARED ✔</text>
+    </g>
+    
+    <g transform="translate(458, 74)">
+      <rect x="5" y="5" width="404" height="132" fill="#111111"/>
+      <rect x="0" y="0" width="404" height="132" fill="#ffffff" stroke="#111111" stroke-width="3.5"/>
+      <rect x="0" y="0" width="404" height="32" fill="#111111"/>
+      <text x="14" y="21" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="14.5" fill="#ffffff">🌍 GeoSentry</text>
+      <rect x="292" y="5" width="102" height="22" fill="#ffffff"/>
+      <text x="343" y="20" text-anchor="middle" font-family="'Courier New', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-weight="bold" font-size="11" fill="#111111">MISSION 02</text>
+
+      <text x="14" y="53" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="13.5" fill="#111111">Geospatial &amp; Social-Data Monitoring</text>
+      <text x="14" y="74" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="12" fill="#333333">Real-time data collection, processing, and geographic threat visualization.</text>
+
+      <line x1="14" y1="92" x2="390" y2="92" stroke="#111111" stroke-width="1.5" stroke-dasharray="6 4"/>
+      <text x="14" y="114" font-family="'Courier New', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-weight="bold" font-size="11" fill="#111111">LOADOUT: POSTGIS • NODE.JS • WEBGIS • ML</text>
+      <text x="390" y="114" text-anchor="end" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="11.5" fill="#111111">CLEARED ✔</text>
+    </g>
+    
+    <g transform="translate(30, 224)">
+      <rect x="5" y="5" width="404" height="132" fill="#111111"/>
+      <rect x="0" y="0" width="404" height="132" fill="#ffffff" stroke="#111111" stroke-width="3.5"/>
+      <rect x="0" y="0" width="404" height="32" fill="#111111"/>
+      <text x="14" y="21" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="14.5" fill="#ffffff">🔎 IPB Kehilangan</text>
+      <rect x="292" y="5" width="102" height="22" fill="#ffffff"/>
+      <text x="343" y="20" text-anchor="middle" font-family="'Courier New', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-weight="bold" font-size="11" fill="#111111">MISSION 03</text>
+
+      <text x="14" y="53" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="13.5" fill="#111111">Lost-and-Found Application</text>
+      <text x="14" y="74" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="12" fill="#333333">Campus-wide lost-and-found reporting with API-oriented workflows.</text>
+
+      <line x1="14" y1="92" x2="390" y2="92" stroke="#111111" stroke-width="1.5" stroke-dasharray="6 4"/>
+      <text x="14" y="114" font-family="'Courier New', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-weight="bold" font-size="11" fill="#111111">LOADOUT: LARAVEL • ANDROID • MONGODB • AI</text>
+      <text x="390" y="114" text-anchor="end" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="11.5" fill="#111111">CLEARED ✔</text>
+    </g>
+    
+    <g transform="translate(458, 224)">
+      <rect x="5" y="5" width="404" height="132" fill="#111111"/>
+      <rect x="0" y="0" width="404" height="132" fill="#ffffff" stroke="#111111" stroke-width="3.5"/>
+      <rect x="0" y="0" width="404" height="32" fill="#111111"/>
+      <text x="14" y="21" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="14.5" fill="#ffffff">🍽️ Hafidz Catering</text>
+      <rect x="292" y="5" width="102" height="22" fill="#ffffff"/>
+      <text x="343" y="20" text-anchor="middle" font-family="'Courier New', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-weight="bold" font-size="11" fill="#111111">MISSION 04</text>
+
+      <text x="14" y="53" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="13.5" fill="#111111">Catering Order-Management App</text>
+      <text x="14" y="74" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="12" fill="#333333">Full-stack catering catalog, order tracking, and admin dashboard.</text>
+
+      <line x1="14" y1="92" x2="390" y2="92" stroke="#111111" stroke-width="1.5" stroke-dasharray="6 4"/>
+      <text x="14" y="114" font-family="'Courier New', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-weight="bold" font-size="11" fill="#111111">LOADOUT: LARAVEL • MYSQL • REST API • TAILWIND</text>
+      <text x="390" y="114" text-anchor="end" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="11.5" fill="#111111">CLEARED ✔</text>
+    </g>
+    
+</svg>

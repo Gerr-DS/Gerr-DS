@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220">
+  
+  <defs>
+    <!-- Coarse Ben-Day Halftone Pattern -->
+    <pattern id="halftone-coarse" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#111111" fill-opacity="0.22"/>
+      <circle cx="6" cy="6" r="1.4" fill="#111111" fill-opacity="0.22"/>
+    </pattern>
+
+    <!-- Fine Manga Screentone Pattern -->
+    <pattern id="halftone-fine" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="2.5" r="0.95" fill="#111111" fill-opacity="0.18"/>
+    </pattern>
+
+    <!-- Dark Screentone Pattern -->
+    <pattern id="halftone-dark" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#111111"/>
+      <circle cx="3" cy="3" r="1.35" fill="#ffffff" fill-opacity="0.22"/>
+    </pattern>
+
+    <!-- Diagonal Action Hatching -->
+    <pattern id="diag-hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#111111" stroke-width="2" stroke-opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <rect x="4" y="4" width="892" height="212" fill="#ffffff"/>
+  <rect x="20" y="20" width="866" height="186" fill="#111111"/>
+  <rect x="14" y="14" width="866" height="186" fill="#ffffff" stroke="#111111" stroke-width="4.5"/>
+  <rect x="14" y="14" width="866" height="186" fill="url(#halftone-fine)"/>
+
+  <!-- Animated Radar / Transmission Waves -->
+  <g transform="translate(105, 82)">
+    <circle cx="0" cy="0" r="14" fill="#111111"/>
+    <circle cx="0" cy="0" r="24" fill="none" stroke="#111111" stroke-width="2.5">
+      <animate attributeName="r" values="16;46" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="24" fill="none" stroke="#111111" stroke-width="2.5">
+      <animate attributeName="r" values="16;46" dur="1.8s" begin="0.9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0" dur="1.8s" begin="0.9s" repeatCount="indefinite"/>
+    </circle>
+    <text x="0" y="5" text-anchor="middle" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="14" fill="#ffffff">📡</text>
+  </g>
+
+  <!-- Signal Speech Box -->
+  <rect x="165" y="34" width="570" height="86" fill="#111111"/>
+  <rect x="160" y="29" width="570" height="86" fill="#ffffff" stroke="#111111" stroke-width="3.5"/>
+  <text x="445" y="62" text-anchor="middle" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="22" fill="#111111">📡 SEND A SIGNAL</text>
+  <text x="445" y="92" text-anchor="middle" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="14.5" fill="#111111">Have an idea, a project, or an opportunity? Let's connect.</text>
+
+  <!-- Japanese Signal SFX -->
+  <g transform="translate(752, 76) rotate(-10)">
+    <text x="0" y="0" text-anchor="start" font-family="'DejaVu Sans', 'Droid Sans Fallback', Arial, sans-serif" font-weight="bold" font-size="20" fill="none" stroke="#111111" stroke-width="5" stroke-linejoin="round" >ピピピ...!!</text>
+<text x="0" y="0" text-anchor="start" font-family="'DejaVu Sans', 'Droid Sans Fallback', Arial, sans-serif" font-weight="bold" font-size="20" fill="#ffffff" >ピピピ...!!</text>
+  </g>
+
+  <!-- Cliffhanger Bottom Strip -->
+  <rect x="14" y="148" width="866" height="52" fill="#111111"/>
+  <text x="425" y="180" text-anchor="middle" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="16" letter-spacing="1" fill="#ffffff">END OF ISSUE #01 — TO BE CONTINUED...</text>
+  <text x="815" y="181" text-anchor="middle" font-family="'DejaVu Sans', 'Droid Sans Fallback', Arial, sans-serif" font-weight="bold" font-size="18" fill="#ffffff">つづく!!</text>
+</svg>

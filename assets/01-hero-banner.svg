@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320">
+  
+  <defs>
+    <!-- Coarse Ben-Day Halftone Pattern -->
+    <pattern id="halftone-coarse" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#111111" fill-opacity="0.22"/>
+      <circle cx="6" cy="6" r="1.4" fill="#111111" fill-opacity="0.22"/>
+    </pattern>
+
+    <!-- Fine Manga Screentone Pattern -->
+    <pattern id="halftone-fine" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="2.5" r="0.95" fill="#111111" fill-opacity="0.18"/>
+    </pattern>
+
+    <!-- Dark Screentone Pattern -->
+    <pattern id="halftone-dark" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#111111"/>
+      <circle cx="3" cy="3" r="1.35" fill="#ffffff" fill-opacity="0.22"/>
+    </pattern>
+
+    <!-- Diagonal Action Hatching -->
+    <pattern id="diag-hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#111111" stroke-width="2" stroke-opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <defs>
+    <clipPath id="hero-clip">
+      <rect x="14" y="14" width="864" height="284"/>
+    </clipPath>
+  </defs>
+
+  <!-- White Outer Safe Margin for GitHub Dark Mode -->
+  <rect x="4" y="4" width="892" height="312" fill="#ffffff" stroke="#ffffff" stroke-width="4"/>
+
+  <!-- Hard Ink Offset Shadow -->
+  <rect x="22" y="22" width="864" height="284" fill="#111111"/>
+
+  <!-- Main Manga Panel -->
+  <rect x="14" y="14" width="864" height="284" fill="#ffffff" stroke="#111111" stroke-width="5"/>
+
+  <!-- Clipped Action Background: Rotating Speed-Lines + Halftone -->
+  <g clip-path="url(#hero-clip)">
+    <rect x="14" y="14" width="864" height="284" fill="url(#halftone-fine)"/>
+
+    <!-- Rotating Manga Speed-Lines Burst -->
+    <g transform="translate(450, 156)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/>
+        <polygon points="0,0 519,-12 519,12" fill="#111111" fill-opacity="0.19"/>
+<polygon points="0,0 518,32 516,57" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 514,77 509,102" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 505,122 498,146" fill="#111111" fill-opacity="0.19"/>
+<polygon points="0,0 492,165 484,189" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 476,208 465,231" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 456,248 443,270" fill="#111111" fill-opacity="0.19"/>
+<polygon points="0,0 433,287 418,308" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 406,324 390,343" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 376,358 358,376" fill="#111111" fill-opacity="0.19"/>
+<polygon points="0,0 343,390 324,406" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 308,418 287,433" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 270,443 248,456" fill="#111111" fill-opacity="0.19"/>
+<polygon points="0,0 231,465 208,476" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 189,484 165,492" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 146,498 122,505" fill="#111111" fill-opacity="0.19"/>
+<polygon points="0,0 102,509 77,514" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 57,516 32,518" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 12,519 -12,519" fill="#111111" fill-opacity="0.19"/>
+<polygon points="0,0 -32,518 -57,516" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 -77,514 -102,509" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 -122,505 -146,498" fill="#111111" fill-opacity="0.19"/>
+<polygon points="0,0 -165,492 -189,484" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 -208,476 -231,465" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 -248,456 -270,443" fill="#111111" fill-opacity="0.19"/>
+<polygon points="0,0 -287,433 -308,418" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 -324,406 -343,390" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 -358,376 -376,358" fill="#111111" fill-opacity="0.19"/>
+<polygon points="0,0 -390,343 -406,324" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 -418,308 -433,287" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 -443,270 -456,248" fill="#111111" fill-opacity="0.19"/>
+<polygon points="0,0 -465,231 -476,208" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 -484,189 -492,165" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 -498,146 -505,122" fill="#111111" fill-opacity="0.19"/>
+<polygon points="0,0 -509,102 -514,77" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 -516,57 -518,32" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 -519,12 -519,-12" fill="#111111" fill-opacity="0.19"/>
+<polygon points="0,0 -518,-32 -516,-57" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 -514,-77 -509,-102" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 -505,-122 -498,-146" fill="#111111" fill-opacity="0.19"/>
+<polygon points="0,0 -492,-165 -484,-189" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 -476,-208 -465,-231" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 -456,-248 -443,-270" fill="#111111" fill-opacity="0.19"/>
+<polygon points="0,0 -433,-287 -418,-308" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 -406,-324 -390,-343" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 -376,-358 -358,-376" fill="#111111" fill-opacity="0.19"/>
+<polygon points="0,0 -343,-390 -324,-406" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 -308,-418 -287,-433" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 -270,-443 -248,-456" fill="#111111" fill-opacity="0.19"/>
+<polygon points="0,0 -231,-465 -208,-476" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 -189,-484 -165,-492" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 -146,-498 -122,-505" fill="#111111" fill-opacity="0.19"/>
+<polygon points="0,0 -102,-509 -77,-514" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 -57,-516 -32,-518" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 -12,-519 12,-519" fill="#111111" fill-opacity="0.19"/>
+<polygon points="0,0 32,-518 57,-516" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 77,-514 102,-509" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 122,-505 146,-498" fill="#111111" fill-opacity="0.19"/>
+<polygon points="0,0 165,-492 189,-484" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 208,-476 231,-465" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 248,-456 270,-443" fill="#111111" fill-opacity="0.19"/>
+<polygon points="0,0 287,-433 308,-418" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 324,-406 343,-390" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 358,-376 376,-358" fill="#111111" fill-opacity="0.19"/>
+<polygon points="0,0 390,-343 406,-324" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 418,-308 433,-287" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 443,-270 456,-248" fill="#111111" fill-opacity="0.19"/>
+<polygon points="0,0 465,-231 476,-208" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 484,-189 492,-165" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 498,-146 505,-122" fill="#111111" fill-opacity="0.19"/>
+<polygon points="0,0 509,-102 514,-77" fill="#111111" fill-opacity="0.09"/>
+<polygon points="0,0 516,-57 518,-32" fill="#111111" fill-opacity="0.09"/>
+      </g>
+    </g>
+
+    <!-- Radial White Center Clearing for Crisp Text Readability -->
+    <ellipse cx="450" cy="156" rx="338" ry="112" fill="#ffffff" stroke="#111111" stroke-width="3" stroke-dasharray="14 6"/>
+    <ellipse cx="450" cy="156" rx="326" ry="102" fill="#ffffff"/>
+
+    <!-- Slanted Corner Action Wedges -->
+    <polygon points="14,14 145,14 14,95" fill="#111111"/>
+    <polygon points="878,298 745,298 878,215" fill="#111111"/>
+  </g>
+
+  <!-- Issue Badge Top Left -->
+  <g transform="translate(32, 28)">
+    <rect x="4" y="4" width="236" height="30" fill="#111111"/>
+    <rect x="0" y="0" width="236" height="30" fill="#ffffff" stroke="#111111" stroke-width="3"/>
+    <text x="118" y="20" text-anchor="middle" font-family="'Courier New', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-weight="bold" font-size="12.5" fill="#111111">SHONEN DEV ARCHIVE // #01</text>
+  </g>
+
+  <!-- Chapter Stamp Top Right -->
+  <g transform="translate(706, 28)">
+    <rect x="0" y="0" width="154" height="30" fill="#111111"/>
+    <text x="77" y="20" text-anchor="middle" font-family="'Courier New', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-weight="bold" font-size="12.5" fill="#ffffff">VOL. 2026 • IPB</text>
+  </g>
+
+  <!-- Japanese Manga SFX: ドドン!! (DODON!!) -->
+  <g transform="translate(64, 126) rotate(-14)">
+    <text x="0" y="0" text-anchor="start" font-family="'DejaVu Sans', 'Droid Sans Fallback', Arial, sans-serif" font-weight="bold" font-size="32" fill="none" stroke="#111111" stroke-width="6" stroke-linejoin="round" >ドドン!!</text>
+<text x="0" y="0" text-anchor="start" font-family="'DejaVu Sans', 'Droid Sans Fallback', Arial, sans-serif" font-weight="bold" font-size="32" fill="#ffffff" >ドドン!!</text>
+    <text x="8" y="22" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="14" fill="#111111">DODON!!</text>
+    <animateTransform attributeName="transform" type="translate" values="64,126; 61,121; 67,127; 64,126" dur="0.45s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Japanese Manga SFX: ババーン!! (BABAAAN!!) -->
+  <g transform="translate(712, 215) rotate(11)">
+    <text x="0" y="0" text-anchor="start" font-family="'DejaVu Sans', 'Droid Sans Fallback', Arial, sans-serif" font-weight="bold" font-size="28" fill="none" stroke="#111111" stroke-width="6" stroke-linejoin="round" >ババーン!!</text>
+<text x="0" y="0" text-anchor="start" font-family="'DejaVu Sans', 'Droid Sans Fallback', Arial, sans-serif" font-weight="bold" font-size="28" fill="#ffffff" >ババーン!!</text>
+    <text x="16" y="20" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="13" fill="#111111">AWAKEN!!</text>
+    <animateTransform attributeName="transform" type="translate" values="712,215; 715,210; 710,216; 712,215" dur="0.5s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Main Manga Title with Bold Ink Shadow -->
+  <text x="454" y="144" text-anchor="middle" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="48" letter-spacing="1.5" fill="#111111">Gerr-DS/README.md</text>
+  <text x="450" y="140" text-anchor="middle" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="48" fill="none" stroke="#111111" stroke-width="4" stroke-linejoin="round" letter-spacing="1.5">Gerr-DS/README.md</text>
+<text x="450" y="140" text-anchor="middle" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="48" fill="#ffffff" letter-spacing="1.5">Gerr-DS/README.md</text>
+
+  <!-- Subtitle Speech Ribbon -->
+  <rect x="166" y="160" width="568" height="36" fill="#111111" transform="skewX(-10)"/>
+  <text x="450" y="183" text-anchor="middle" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="14" fill="#ffffff">A developer's field notes: ideas, code, experiments, and things shipped.</text>
+
+  <!-- Navigation Action Pills -->
+  <g transform="translate(230, 214)">
+    <rect x="3" y="3" width="134" height="30" fill="#111111"/>
+    <rect x="0" y="0" width="134" height="30" fill="#ffffff" stroke="#111111" stroke-width="2.5"/>
+    <text x="67" y="20" text-anchor="middle" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="13" fill="#111111">★ PORTFOLIO</text>
+
+    <rect x="155" y="3" width="128" height="30" fill="#111111"/>
+    <rect x="152" y="0" width="128" height="30" fill="#111111" stroke="#111111" stroke-width="2.5"/>
+    <text x="216" y="20" text-anchor="middle" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="13" fill="#ffffff">⚡ GITHUB</text>
+
+    <rect x="301" y="3" width="138" height="30" fill="#111111"/>
+    <rect x="298" y="0" width="138" height="30" fill="#ffffff" stroke="#111111" stroke-width="2.5"/>
+    <text x="367" y="20" text-anchor="middle" font-family="Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-weight="bold" font-size="13" fill="#111111">💥 PROJECTS</text>
+  </g>
+</svg>
