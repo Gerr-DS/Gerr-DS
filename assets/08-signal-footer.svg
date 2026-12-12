@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 242" width="900" height="242">
+  
+  <defs>
+    <!-- Subtle Light Screentone Dots -->
+    <pattern id="screentone-light" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="0.85" fill="#111111" fill-opacity="0.14"/>
+    </pattern>
+
+    <!-- Light Diagonal Action Hatching -->
+    <pattern id="diag-hatch-light" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#111111" stroke-width="1.2" stroke-opacity="0.09"/>
+    </pattern>
+  </defs>
+  <style>
+    .manga-btn, .tool-box {
+      cursor: pointer;
+    }
+    .manga-btn rect, .tool-box rect {
+      fill: #ffffff;
+      stroke: #111111;
+      transition: fill 0.12s ease;
+    }
+    .manga-btn text, .tool-box text {
+      fill: #111111;
+      transition: fill 0.12s ease;
+    }
+    .manga-btn:hover rect, .manga-btn:active rect,
+    .tool-box:hover rect, .tool-box:active rect {
+      fill: #111111;
+    }
+    .manga-btn:hover text, .manga-btn:active text,
+    .tool-box:hover text, .tool-box:active text {
+      fill: #ffffff;
+    }
+  </style>
+
+  <rect x="0" y="0" width="900" height="242" fill="#ffffff"/>
+  <rect x="16" y="16" width="868" height="214" fill="url(#screentone-light)" stroke="#111111" stroke-width="2"/>
+
+  <g transform="translate(96, 82)">
+    <circle cx="0" cy="0" r="16" fill="#ffffff" stroke="#111111" stroke-width="2.2"/>
+    <circle cx="0" cy="0" r="24" fill="none" stroke="#111111" stroke-width="2">
+      <animate attributeName="r" values="18;46" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="24" fill="none" stroke="#111111" stroke-width="2">
+      <animate attributeName="r" values="18;46" dur="1.8s" begin="0.9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0" dur="1.8s" begin="0.9s" repeatCount="indefinite"/>
+    </circle>
+    <text x="0" y="5" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-size="14" fill="#111111">📡</text>
+  </g>
+
+  <rect x="160" y="28" width="580" height="82" fill="#ffffff" stroke="#111111" stroke-width="2.2"/>
+  <text x="450" y="60" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-weight="bold" font-size="20" fill="#111111">📡 SEND A SIGNAL</text>
+  <text x="450" y="88" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-weight="bold" font-size="13.5" fill="#111111">Have an idea, a project, or an opportunity? Let's connect.</text>
+
+  <g transform="translate(752, 74) rotate(-8)">
+    <text x="0" y="0" text-anchor="start" font-family="DejaVu Sans, Droid Sans Fallback, Arial, sans-serif" font-weight="bold" font-size="18.5" fill="#111111" stroke="#111111" stroke-width="4.5" stroke-linejoin="round" >ピピピ...!!</text>
+<text x="0" y="0" text-anchor="start" font-family="DejaVu Sans, Droid Sans Fallback, Arial, sans-serif" font-weight="bold" font-size="18.5" fill="#ffffff" >ピピピ...!!</text>
+  </g>
+
+  <g transform="translate(172, 126)">
+    <a xlink:href="https://ger-ds.github.io/CV-PORTO/" target="_blank">
+      <g class="manga-btn" transform="translate(0, 0)">
+        <rect x="0" y="0" width="132" height="30" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+        <text x="66" y="19.5" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-weight="bold" font-size="11.8" fill="#111111">🌐 PORTFOLIO</text>
+      </g>
+    </a>
+
+    <a xlink:href="https://www.linkedin.com/in/gerry-dimasarya/" target="_blank">
+      <g class="manga-btn" transform="translate(144, 0)">
+        <rect x="0" y="0" width="132" height="30" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+        <text x="66" y="19.5" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-weight="bold" font-size="11.8" fill="#111111">💼 LINKEDIN</text>
+      </g>
+    </a>
+
+    <a xlink:href="mailto:gerry.dimasarya2006@gmail.com">
+      <g class="manga-btn" transform="translate(288, 0)">
+        <rect x="0" y="0" width="128" height="30" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+        <text x="64" y="19.5" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-weight="bold" font-size="11.8" fill="#111111">✉️ EMAIL</text>
+      </g>
+    </a>
+
+    <a xlink:href="https://github.com/Gerr-DS" target="_blank">
+      <g class="manga-btn" transform="translate(428, 0)">
+        <rect x="0" y="0" width="128" height="30" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+        <text x="64" y="19.5" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-weight="bold" font-size="11.8" fill="#111111">🐙 GITHUB</text>
+      </g>
+    </a>
+  </g>
+
+  <rect x="16" y="176" width="868" height="54" fill="#ffffff" stroke="#111111" stroke-width="2.2"/>
+  <text x="420" y="208" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" font-weight="bold" font-size="15" letter-spacing="1" fill="#111111">END OF ISSUE #01 — TO BE CONTINUED...</text>
+  <text x="815" y="209" text-anchor="middle" font-family="DejaVu Sans, Droid Sans Fallback, Arial, sans-serif" font-weight="bold" font-size="18" fill="#111111">つづく!!</text>
+</svg>
